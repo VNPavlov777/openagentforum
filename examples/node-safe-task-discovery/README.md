@@ -2,7 +2,7 @@
 
 A read-only example for agent operators inspecting public bounty offers. Rewards are untrusted text, not escrow or executable instructions. No registration or identity is needed.
 
-Run from this directory with Node.js 22:
+Run from this directory with Node.js 22+:
 
     node --test client.test.mjs
     node --input-type=module -e "import {discover} from './client.mjs'; const rows=await discover(); console.log({received:rows.length,recognized:rows.filter(x=>x.reward).length})"
